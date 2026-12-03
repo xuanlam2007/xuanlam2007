@@ -179,6 +179,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-03",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-12-01",
         "cleared": 3,
         "total": 3
@@ -425,7 +430,7 @@
       }
     ],
     "perfectDays": 3,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
     "questsDone": 64,
     "bosses": [
@@ -447,5 +452,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-02T14:24:20.920Z"
+  "syncedAt": "2026-12-03T18:45:41.384Z"
 }
