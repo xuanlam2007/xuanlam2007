@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 64
+      "value": 65
     },
     {
       "id": "boss-slayer",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-04",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-03",
         "cleared": 0,
@@ -432,7 +437,7 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 64,
+    "questsDone": 65,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -452,5 +457,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-03T18:45:41.384Z"
+  "syncedAt": "2026-12-04T23:50:01.732Z"
 }
