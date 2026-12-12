@@ -2,7 +2,7 @@
   "login": "xuanlam2007",
   "level": 9,
   "overall": "A",
-  "overallPercentile": 0.8978905581875648,
+  "overallPercentile": 0.8972503802048051,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 7,
+      "value": 6,
       "rank": "A",
-      "percentile": 0.8946899329661583
+      "percentile": 0.8841072699420367
     },
     {
       "code": "CHA",
@@ -126,7 +126,7 @@
     {
       "id": "star-collector",
       "tier": 0,
-      "value": 7
+      "value": 6
     },
     {
       "id": "beacon",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-11",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-10",
         "cleared": 0,
@@ -495,5 +500,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-11T08:28:00.244Z"
+  "syncedAt": "2026-12-12T08:41:30.584Z"
 }
