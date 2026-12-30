@@ -62,13 +62,6 @@
       "from": "1",
       "to": "2",
       "at": "2026-12-25T21:55:13.624Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "daily-grinder",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-23T21:54:02.767Z"
     }
   ],
   "achievements": [
@@ -180,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 102
+      "value": 103
     },
     {
       "id": "boss-slayer",
@@ -200,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-30",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-29",
         "cleared": 3,
@@ -494,17 +492,12 @@
         "date": "2026-10-31",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-30",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 9,
-    "run": 1,
+    "run": 0,
     "bestRun": 2,
-    "questsDone": 102,
+    "questsDone": 103,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -526,5 +519,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-29T22:40:53.097Z"
+  "syncedAt": "2026-12-30T23:42:01.708Z"
 }
