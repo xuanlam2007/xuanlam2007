@@ -55,13 +55,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-26T20:47:04.394Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "escape-artist",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-25T21:55:13.624Z"
     }
   ],
   "achievements": [
@@ -173,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 103
+      "value": 104
     },
     {
       "id": "boss-slayer",
@@ -193,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2027-01-01",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-31",
         "cleared": 0,
@@ -487,17 +485,12 @@
         "date": "2026-11-02",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-11-01",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 9,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 103,
+    "questsDone": 104,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -519,5 +512,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-31T22:37:22.485Z"
+  "syncedAt": "2027-01-01T22:39:43.197Z"
 }
